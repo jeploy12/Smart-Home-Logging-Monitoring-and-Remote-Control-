@@ -25,10 +25,10 @@ Monitored Rooms
 
 Component                ESP32 GPIO 
 
-| DHT11                 | GPIO 4  |
-| PIR Sensor            | GPIO 27 |
-| LDR                   | GPIO 34 |
-| SG90 Servo Signal     | GPIO 18 |
+| DHT11                   GPIO 4 
+| PIR Sensor              GPIO 27 
+| LDR                     GPIO 34 
+| SG90 Servo Signal       GPIO 18 
 
 System Architecture
 
